@@ -1,6 +1,7 @@
-spring:
-  application:
-    name: Config-Default
+# ************ Commented application name becuase it should contain common properties in the the microservices  **********
+# spring:
+#   application:
+#     name: Config-Default
 eureka:
   client:
     register-with-eureka: true
